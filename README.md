@@ -2,7 +2,7 @@
 
 **I rebuild software people take for granted, to learn what makes it hard.**<br>
 So far that means version control, a chess engine, a music player, a multiplayer whiteboard and an exchange.<br>
-I work in Rust, TypeScript and Solidity from Delhi, India.
+I work in TypeScript, Solidity and Rust from Delhi, India.
 
 ## Projects
 
