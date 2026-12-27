@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-light.svg" width="416" alt="Aryan Chaudhary">
+  <img src="./assets/header-light.svg" width="416" alt="Aryan">
 </picture>
 
 I build storage systems, onchain protocols and developer tools.<br>
 Mostly Rust and TypeScript, with Solidity for contracts.<br>
-Based in Meerut, India. Currently building sdoc.
+Based in Delhi, India. Currently building sdoc.
 
 ## Major projects
 
