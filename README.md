@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-light.svg" width="880" alt="Aryan Chaudhary, above a row of 64 thin bars drawn from the SHA-256 hash of arynothic">
+  <img src="./assets/header-light.svg" width="880" alt="Aryan, above a row of 64 thin bars drawn from the SHA-256 hash of arynothic">
 </picture>
 
 **I build storage systems, onchain protocols and developer tools in Rust and TypeScript.**<br>
-Meerut, India
+Delhi, India
 
 Most of my work is about state that has to stay correct: a commit history anyone can verify, an upload that survives a refresh, a pool whose accounting holds under fuzzing. Right now I'm building sdoc, a documentation browser for the terminal.
 
