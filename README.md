@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-light.svg" width="416" alt="Aryan">
-</picture>
+# Aryan
 
 **I rebuild software people take for granted, to learn what makes it hard.**<br>
 So far that means version control, a chess engine, a music player, a multiplayer whiteboard and an exchange.<br>
